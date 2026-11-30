@@ -1,0 +1,13 @@
+dataset,Task,model,cv_metric,cv_best_score,best_params
+NSL-KDD,binary,RF,f1,0.9969503352278947,"{'max_depth': None, 'n_estimators': 200}"
+NSL-KDD,binary,XGBoost,f1,0.9980291934282542,"{'learning_rate': 0.2, 'max_depth': 6}"
+NSL-KDD,binary,DecisionTree,f1,0.9944124389037711,"{'max_depth': None, 'min_samples_leaf': 1}"
+NSL-KDD,binary,NaiveBayes,f1,0.8846488495181835,{'var_smoothing': 1e-07}
+NSL-KDD,binary,MLP,f1,0.9920150814313022,"{'alpha': 0.001, 'hidden_layer_sizes': (128, 64)}"
+NSL-KDD,binary,SVM,f1,0.9802711861598168,{'C': 10}
+NSL-KDD,multiclass,RF,f1_macro,0.9390920037049437,"{'max_depth': None, 'n_estimators': 200}"
+NSL-KDD,multiclass,XGBoost,f1_macro,0.9455503411480966,"{'learning_rate': 0.1, 'max_depth': 6}"
+NSL-KDD,multiclass,DecisionTree,f1_macro,0.8684711605580429,"{'max_depth': None, 'min_samples_leaf': 1}"
+NSL-KDD,multiclass,NaiveBayes,f1_macro,0.4604792841739229,{'var_smoothing': 1e-05}
+NSL-KDD,multiclass,MLP,f1_macro,0.872457311456623,"{'alpha': 0.0001, 'hidden_layer_sizes': (128, 64)}"
+NSL-KDD,multiclass,SVM,f1_macro,0.8367312864813208,{'C': 10}

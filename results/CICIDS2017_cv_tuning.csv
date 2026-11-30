@@ -1,0 +1,13 @@
+dataset,Task,model,cv_metric,cv_best_score,best_params
+CICIDS2017,binary,RF,f1,0.9924243131676498,"{'max_depth': None, 'n_estimators': 200}"
+CICIDS2017,binary,XGBoost,f1,0.9954052963216661,"{'learning_rate': 0.1, 'max_depth': 6}"
+CICIDS2017,binary,DecisionTree,f1,0.9899931627536382,"{'max_depth': None, 'min_samples_leaf': 1}"
+CICIDS2017,binary,NaiveBayes,f1,0.5664470797957528,{'var_smoothing': 1e-05}
+CICIDS2017,binary,MLP,f1,0.9516793276759807,"{'alpha': 0.0001, 'hidden_layer_sizes': (128, 64)}"
+CICIDS2017,binary,SVM,f1,0.9074513845600143,{'C': 10}
+CICIDS2017,multiclass,RF,f1_macro,0.8835004889251092,"{'max_depth': 20, 'n_estimators': 200}"
+CICIDS2017,multiclass,XGBoost,f1_macro,0.9127719837582882,"{'learning_rate': 0.2, 'max_depth': 6}"
+CICIDS2017,multiclass,DecisionTree,f1_macro,0.9004654807489908,"{'max_depth': 40, 'min_samples_leaf': 1}"
+CICIDS2017,multiclass,NaiveBayes,f1_macro,0.6482086808279695,{'var_smoothing': 1e-07}
+CICIDS2017,multiclass,MLP,f1_macro,0.8003289710247328,"{'alpha': 0.0001, 'hidden_layer_sizes': (128, 64)}"
+CICIDS2017,multiclass,SVM,f1_macro,0.6993148352906797,{'C': 10}
